@@ -1,0 +1,26 @@
+# MATLAB / Simulink 临时文件
+*.asv
+*.autosave
+*.slxc
+*.mexw64
+*.mexa64
+slprj/
++bus_conv_fcns/
+codegen/
+_sfprj/
+
+# Python / ROS 2
+__pycache__/
+*.pyc
+.venv/
+build/
+install/
+log/
+
+# 大体积录屏文件（不建议进 Git，建议网盘共享）
+*.mp4
+*.avi
+*.mkv
+*.bag
+*.mcap
+*.db3
